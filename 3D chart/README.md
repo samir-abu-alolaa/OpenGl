@@ -1,0 +1,1 @@
+Use the spacebar twice to start the animation. THe arrows control the camera movment. 
